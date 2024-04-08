@@ -45,7 +45,7 @@ $$ LPIPS(x, x_0) = \sum_{l} \frac{1}{H_l \cdot W_l} \sum_{h, w} \left\| w^l \odo
 >
 > |<b>LPIPS</b>|
 > |:---:|
-> | ![](./src/LPIPS.png) |
+> | ![image](https://github.com/Cap-di/Capstone_design/assets/141709052/abde5beb-1af6-4fcb-9b69-edfbf5eb2d9f) |
 >
 > $\hat{y}^l_{hw}$, $\hat{y}^l_{0hw}$ : channel dimension으로 unit-normalized된 activation map
 > $w^l$ : channel-wise scaling factor
