@@ -66,3 +66,7 @@ $$CD(P, Q) = \frac{1}{|P|} \sum_{p \in P} \min_{q \in Q} \|p - q\|_2^2 + \frac{1
 $$IoU = \frac{A \cap B}{A \cup B} = \frac{Area\ of\ Intersection}{A + B - Area\ of\ Intersection}$$
 
 > Area of Intersection : 두 영역의 교집합
+
+#### Others
+- IS(Inspection Score)
+- FID(Frechet Inception Distance)
