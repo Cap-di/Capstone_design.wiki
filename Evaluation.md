@@ -85,9 +85,9 @@ ground_truth = np.array([[1, 2, 2], [8, 2, 1], [3, 255, 1]])
 results = mean_iou.compute(predictions=predicted, references=ground_truth, num_labels=10, ignore_index=255)
 ```
 
-> `predictions (List[ndarray])`: List of predicted segmentation maps, each of shape (height, width). Each segmentation map can be of a different size.
-> `references (List[ndarray])`: List of ground truth segmentation maps, each of shape (height, width). Each segmentation map can be of a different size.
-> `num_labels (int)`: Number of classes (categories).
+> `predictions (List[ndarray])`: List of predicted segmentation maps, each of shape (height, width). Each segmentation map can be of a different size. <br>
+> `references (List[ndarray])`: List of ground truth segmentation maps, each of shape (height, width). Each segmentation map can be of a different size. <br>
+> `num_labels (int)`: Number of classes (categories). <br>
 > `ignore_index (int)`: Index that will be ignored during evaluation.
 
 #### Others
