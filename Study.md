@@ -11,7 +11,7 @@
 
 
 - 보통 feed-forward layer 다음에 Adapter layer 추가
-- 원래 모델은 freeze 시킨 후, adapter만 학습시키는 방식
+- 원래 모델은 freeze 시킨 후, Adapter만 학습시키는 방식
 - 훈련할 파라미터가 훨씬 적어져 효율적이라는 장점
 
 
