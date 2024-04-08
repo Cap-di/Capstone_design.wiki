@@ -2,7 +2,7 @@
 
 
 
-거대한 모델을 통째로 tuning 하는 것은 비효율적이다... 효율적인 fine-tuning 방법 => **Adapter** 
+거대한 모델을 통째로 tuning 하는 것은 비효율적이다. . . 효율적인 fine-tuning 방법 => **Adapter** 
 
 
 **Adapter** 
