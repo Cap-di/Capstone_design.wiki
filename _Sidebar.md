@@ -1,1 +1,1 @@
-.
+TripoSR
