@@ -74,20 +74,20 @@ The configuration of channels within the triplane-NeRF representation 이 훈련
 아티팩트를 상당히 줄이고 재구성의 신뢰성을 높였습니다.
 
 ![Loss_mask](https://github.com/Cap-di/Capstone_design/assets/141709052/5b4ec498-de84-4223-bb6c-d272c2c332c8)
-> $\hat{M}_v$: $v$번째 supervision view에 대한 렌더링된 마스크 이미지
-> $M_v^{GT}$: $v$번째 supervision view에 대한 ground truth 마스크 이미지
-> $BCE()$: binary cross-entropy loss
-> supervision view : 3D 모델을 렌더링하여 감독(supervision)에 사용되는 시점(view)
+> $\hat{M}_v$: $v$번째 supervision view에 대한 렌더링된 마스크 이미지 <br>
+> $M_v^{GT}$: $v$번째 supervision view에 대한 ground truth 마스크 이미지 <br>
+> $BCE()$: binary cross-entropy loss <br>
+> supervision view : 3D 모델을 렌더링하여 감독(supervision)에 사용되는 시점(view) <br>
 > ground truth 이미지 : 실제 실물 객체나 장면을 촬영하여 얻은 이미지를 말합니다. 즉, 3D 복원 모델이 궁극적으로 재현하고자 하는 참값 이미지를 의미합니다.
 
 ![Loss_recon](https://github.com/Cap-di/Capstone_design/assets/141709052/04d33da9-66dc-45ae-bcdb-667c29158467)
-> $V$ : 모든 supervision view의 수
-> $\mathcal{L}_{MSE}$: mean squared error loss
-> $\hat{I}_v$ : $v$번째 supervision view에 대한 렌더링된 3D 모델의 RGB 이미지.
-> $I_v^{GT}$ : $v$번째 supervision view에 대한 실제 그라운드 트루스 3D 모델의 RGB 이미지.
-> $\lambda_{LPIPS}$, $\lambda_{mask}$ : 각 손실항의 가중치
-> $\mathcal{L}_{LPIPS}()$: LPIPS 퍼셉션 손실
-> $\mathcal{L}_{mask}()$: 마스크 손실 함수. 렌더링 마스크와 ground truth 마스크 간의 BCE 손실
+> $V$ : 모든 supervision view의 수 <br>
+> $\mathcal{L}\_{MSE}$ : mean squared error loss <br>
+> $\hat{I}\_v$ : $v$번째 supervision view에 대한 렌더링된 3D 모델의 RGB 이미지. <br>
+> $I_v\^{GT}$ : $v$번째 supervision view에 대한 실제 그라운드 트루스 3D 모델의 RGB 이미지. <br>
+> $\lambda\_{LPIPS}$, $\lambda_{mask}$ : 각 손실항의 가중치 <br>
+> $\mathcal{L}\_{LPIPS}()$: LPIPS 퍼셉션 손실 <br>
+> $\mathcal{L}\_{mask}()$: 마스크 손실 함수. 렌더링 마스크와 ground truth 마스크 간의 BCE 손실
 
 Supervision view란 3D 모델을 렌더링하여 그에 대한 감독(supervision) 신호로 사용되는 특정 시점(view)을 의미합니다.
 3D 복원 모델을 훈련할 때, 실제 3D 객체 또는 장면의 다양한 각도에서 촬영된 2D 이미지 집합이 주어집니다. 이 이미지들이 바로 그라운드 트루스(ground truth) 이미지입니다.
@@ -124,6 +124,7 @@ TripoSR 모델의 성능을 피드포워드 기술을 사용하는 기존의 SOT
 
 ### Runtime
 TripoSR은 NVIDIA A100 GPU에서 단일 이미지로부터 약 0.5초 만에 3D 메쉬를 생성할 수 있습니다.
+
 ![Comparision_with_SOTA](https://github.com/Cap-di/Capstone_design/assets/141709052/0d16063e-5f65-407f-992c-0b44f63de139)
 
 ---
