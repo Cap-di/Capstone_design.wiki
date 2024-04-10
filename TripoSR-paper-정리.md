@@ -53,6 +53,7 @@ latent vectors 를 triplane-NeRF representation으로 변환([Efficient Geometry
 </dl>
 conditioning the image-to-triplane projection on camera parameters 대신에 모델이 훈련 및 추론 중에 카메라 매개변수를 "추측"하도록 함. 이는 추론할때 모델이 input wild한 input image에 강점을 가짐.<br>
 이는 정확한 카메라 정보 없이도 광범위한 실제 시나리오를 처리할 수 있는 보다 적응력 있고 탄력적인 모델을 개발하는 것을 목표.
+
 ![Table1](https://github.com/Cap-di/Capstone_design/assets/141709052/4f049931-1568-4c7d-83d6-82254de59690)
 
 ### Data Improvement
