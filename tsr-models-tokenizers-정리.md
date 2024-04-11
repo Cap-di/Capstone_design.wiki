@@ -29,14 +29,21 @@ configure 메서드를 통해 모델을 설정하고, forward 메서드를 통�
 - enable_gradient_checkpointing 설정이 활성화되어 있으면, 모델의 gradient checkpointing을 활성화. 이는 메모리 사용량을 줄이기 위한 기법.
 - 이미지의 평균과 표준편차를 버퍼에 등록. 이 값들은 이미지를 정규화하는 데 사용.
 
+
 ```python
 self.register_buffer(
             "image_mean",
             torch.as_tensor([0.485, 0.456, 0.406]).reshape(1, 1, 3, 1, 1),
             persistent=False,
         )
+self.register_buffer(
+            "image_std",
+            torch.as_tensor([0.229, 0.224, 0.225]).reshape(1, 1, 3, 1, 1),
+            persistent=False,
+        )
 ```
 
+> ImageNet 데이터셋의 RGB 채널별 평균과 표준편차를 미리 계산한거 <br>
 > `as_tensor()` : Python의 리스트나 numpy 배열 등을 PyTorch의 텐서로 변환하는데 사용 <br>
 > [ <br>
 >  [ <br>
@@ -58,20 +65,6 @@ forward() 메서드는 모델의 순전파를 수행하는 함수. 이 메서드
 2. `batch_size, n_input_views = images.shape[:2]` : 이미지의 배치 크기와 입력 뷰의 수를 가져옴
 3. 정규화. 각 픽셀 값을 평균으로 빼고 표준 편차로 나눔. 정규 분포를 따르게 함
 
-```python
-self.register_buffer(
-            "image_mean",
-            torch.as_tensor([0.485, 0.456, 0.406]).reshape(1, 1, 3, 1, 1),
-            persistent=False,
-        )
-self.register_buffer(
-            "image_std",
-            torch.as_tensor([0.229, 0.224, 0.225]).reshape(1, 1, 3, 1, 1),
-            persistent=False,
-        )
-```
-
-> ImageNet 데이터셋의 RGB 채널별 평균과 표준편차를 미리 계산한거
 
 4. 정규화된 이미지를 모델에 전달하고 출력을 `out`으로 저장. `rearrange()` 함수를 사용하여 차원 재배열
 
