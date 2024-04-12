@@ -41,7 +41,7 @@
 ## `def convert_and_resize`
 이미지를 텐서로 변환하고 크기를 조정하여 출력
 
->input: 이미지데이터 resize할 크기
+>input: 이미지데이터 resize할 크기 <br>
 >output: resize한 이미지
 
 
@@ -56,9 +56,8 @@
 
 ## `def chunk_batch`
 대규모 입력데이터를 작은 청크로 나누어 지정된 함수를 반복 실행(메모리 부족 문제를 완화하기 위해 사용)
-> input: # 실행할 함수, 청크의 크기, 실행할 함수의 인수들
-
-> output: 실행결과를 반환
+> input: # 실행할 함수, 청크의 크기, 실행할 함수의 인수들 <br>
+> output: 실행결과를 반환 <br>
 
 
 
